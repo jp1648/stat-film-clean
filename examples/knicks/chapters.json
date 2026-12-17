@@ -1,0 +1,158 @@
+{
+    "chapters": [
+        {
+            "id": 0,
+            "time_base": "1/1000",
+            "start": 0,
+            "start_time": "0.000000",
+            "end": 8200,
+            "end_time": "8.200000",
+            "tags": {
+                "title": "Close losses doubled"
+            }
+        },
+        {
+            "id": 1,
+            "time_base": "1/1000",
+            "start": 8200,
+            "start_time": "8.200000",
+            "end": 21000,
+            "end_time": "21.000000",
+            "tags": {
+                "title": "All opponents • 1–10 points"
+            }
+        },
+        {
+            "id": 2,
+            "time_base": "1/1000",
+            "start": 21000,
+            "start_time": "21.000000",
+            "end": 31933,
+            "end_time": "31.933000",
+            "tags": {
+                "title": "All opponents • 11+ points"
+            }
+        },
+        {
+            "id": 3,
+            "time_base": "1/1000",
+            "start": 31933,
+            "start_time": "31.933000",
+            "end": 47033,
+            "end_time": "47.033000",
+            "tags": {
+                "title": "Below .500 • 1–10 points"
+            }
+        },
+        {
+            "id": 4,
+            "time_base": "1/1000",
+            "start": 47033,
+            "start_time": "47.033000",
+            "end": 60333,
+            "end_time": "60.333000",
+            "tags": {
+                "title": "Below .500 • 11+ points"
+            }
+        },
+        {
+            "id": 5,
+            "time_base": "1/1000",
+            "start": 60333,
+            "start_time": "60.333000",
+            "end": 71833,
+            "end_time": "71.833000",
+            "tags": {
+                "title": "Above .500 • 1–10 points"
+            }
+        },
+        {
+            "id": 6,
+            "time_base": "1/1000",
+            "start": 71833,
+            "start_time": "71.833000",
+            "end": 86633,
+            "end_time": "86.633000",
+            "tags": {
+                "title": "Above .500 • 11+ points"
+            }
+        },
+        {
+            "id": 7,
+            "time_base": "1/1000",
+            "start": 86633,
+            "start_time": "86.633000",
+            "end": 93500,
+            "end_time": "93.500000",
+            "tags": {
+                "title": "Even records"
+            }
+        },
+        {
+            "id": 8,
+            "time_base": "1/1000",
+            "start": 93500,
+            "start_time": "93.500000",
+            "end": 102285,
+            "end_time": "102.285000",
+            "tags": {
+                "title": "The full record"
+            }
+        },
+        {
+            "id": 9,
+            "time_base": "1/1000",
+            "start": 102285,
+            "start_time": "102.285000",
+            "end": 108867,
+            "end_time": "108.867000",
+            "tags": {
+                "title": "The fourth-quarter question"
+            }
+        },
+        {
+            "id": 10,
+            "time_base": "1/1000",
+            "start": 108867,
+            "start_time": "108.867000",
+            "end": 119667,
+            "end_time": "119.667000",
+            "tags": {
+                "title": "Four of ten • Both seasons"
+            }
+        },
+        {
+            "id": 11,
+            "time_base": "1/1000",
+            "start": 119667,
+            "start_time": "119.667000",
+            "end": 131433,
+            "end_time": "131.433000",
+            "tags": {
+                "title": "Which leads slipped away?"
+            }
+        },
+        {
+            "id": 12,
+            "time_base": "1/1000",
+            "start": 131433,
+            "start_time": "131.433000",
+            "end": 143367,
+            "end_time": "143.367000",
+            "tags": {
+                "title": "Orlando • A 19-point swing"
+            }
+        },
+        {
+            "id": 13,
+            "time_base": "1/1000",
+            "start": 143367,
+            "start_time": "143.367000",
+            "end": 157233,
+            "end_time": "157.233000",
+            "tags": {
+                "title": "The six losses below .500"
+            }
+        }
+    ]
+}
