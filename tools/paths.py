@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def local_file(key, override=None):
+def local_file(key, override=None, *, directory=False):
     value = override or os.environ.get(key)
     config = ROOT / ".env.local"
     if not value and config.is_file():
@@ -19,6 +19,6 @@ def local_file(key, override=None):
     path = Path(value).expanduser()
     if not path.is_absolute() and not override:
         path = ROOT / path
-    if not path.is_file():
+    if not (path.is_dir() if directory else path.is_file()):
         raise SystemExit(f"Cannot find the file configured for {key}")
     return path.resolve()

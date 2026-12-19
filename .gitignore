@@ -17,3 +17,4 @@ episodes/
 *.mov
 *.m4a
 .cache/
+.venv

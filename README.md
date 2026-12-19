@@ -19,6 +19,10 @@ The [project instructions](AGENTS.md) connect the stages. Each skill also works 
 
 Read [the house style](docs/direction.md), [chart choices](docs/charts.md), [voice settings](docs/voice.md) and [delivery workflow](docs/delivery.md) as needed. The [worked example](examples/knicks/method.md) includes a [timed script](examples/knicks/script.md), [51 game results](examples/knicks/games.csv), [15 fourth-quarter summaries](examples/knicks/fourth.csv), captions and chapter metadata.
 
+## Run the agent team
+
+The [local producer](docs/producer.md) turns one player appearance into a checked research packet or narrated vertical review cut. The data analyst and highlight scout work with separate tools.
+
 ## Local tools
 
 Run from this folder with Python 3.11 or newer. Set `CUT_FILE` to the video you want to inspect. The first two commands use the standard library. Media checks require FFmpeg and ffprobe.
